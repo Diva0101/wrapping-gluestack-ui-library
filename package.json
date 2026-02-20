@@ -1,5 +1,5 @@
 {
-  "name": "@my-wrepper-gluestack/ui",
+  "name": "@diva0101/ui",
   "version": "0.1.0",
   "description": "Reusable UI component library wrapping gluestack-ui",
   "main": "dist/index.js",
